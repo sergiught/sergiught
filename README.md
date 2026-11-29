@@ -49,11 +49,11 @@ Off the clock, I’m a serious foodie. I love hunting down new restaurants, cook
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#240](https://github.com/sergiught/openfga-cli/pull/240) in [sergiught/openfga-cli](https://github.com/sergiught/openfga-cli)
-2. 💪 Opened PR [#240](https://github.com/sergiught/openfga-cli/pull/240) in [sergiught/openfga-cli](https://github.com/sergiught/openfga-cli)
-3. 💪 Opened PR [#239](https://github.com/sergiught/openfga-cli/pull/239) in [sergiught/openfga-cli](https://github.com/sergiught/openfga-cli)
-4. 🗣 Commented on [#137](https://github.com/sergiught/auth0-mock/pull/137#issuecomment-6961726033) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
-5. 🗣 Commented on [#137](https://github.com/sergiught/auth0-mock/pull/137#issuecomment-6959174412) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+1. 🗣 Commented on [#141](https://github.com/sergiught/auth0-mock/pull/141#issuecomment-7260701620) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+2. 🗣 Commented on [#140](https://github.com/sergiught/auth0-mock/pull/140#issuecomment-7260667919) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+3. 🗣 Commented on [#139](https://github.com/sergiught/auth0-mock/pull/139#issuecomment-7260507921) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+4. 🗣 Commented on [#141](https://github.com/sergiught/auth0-mock/pull/141#issuecomment-7260337210) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+5. 🗣 Commented on [#139](https://github.com/sergiught/auth0-mock/pull/139#issuecomment-7260076713) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
 <!--END_SECTION:activity-->
 
 
