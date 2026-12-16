@@ -49,11 +49,11 @@ Off the clock, I’m a serious foodie. I love hunting down new restaurants, cook
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#148](https://github.com/sergiught/auth0-mock/pull/148) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
-2. 🎉 Merged PR [#807](https://github.com/openfga/cli/pull/807) in [openfga/cli](https://github.com/openfga/cli)
-3. 💪 Opened PR [#148](https://github.com/sergiught/auth0-mock/pull/148) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
-4. 🎉 Merged PR [#147](https://github.com/sergiught/auth0-mock/pull/147) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
-5. 💪 Opened PR [#147](https://github.com/sergiught/auth0-mock/pull/147) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+1. 💪 Opened PR [#160](https://github.com/sergiught/auth0-mock/pull/160) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+2. 💪 Opened PR [#159](https://github.com/sergiught/auth0-mock/pull/159) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+3. ℹ️ Labeled PR [#158](https://github.com/sergiught/auth0-mock/pull/158) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+4. 💪 Opened PR [#158](https://github.com/sergiught/auth0-mock/pull/158) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
+5. 🎉 Merged PR [#157](https://github.com/sergiught/auth0-mock/pull/157) in [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock)
 <!--END_SECTION:activity-->
 
 
